@@ -1,0 +1,12 @@
+{
+  "channels": [
+    "https://t.me/example_channel"
+  ],
+  "admins_to_remove": [
+    "@temporary_admin"
+  ],
+  "settings": {
+    "remove_completely": true,
+    "remove_from_channel_only": false
+  }
+}
